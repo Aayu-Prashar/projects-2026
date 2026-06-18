@@ -1,0 +1,145 @@
+/* ===== General Layout ===== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Red Header Background Behind Navbar ===== */
+.navbar-header {
+  background-color: #b30000;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: #ffffff !important;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .navbar-brand {
+  color: #b30000 !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+}
+
+.navbar .navbar-brand:hover {
+  color: #ff0000 !important;
+}
+
+.navbar .nav-link {
+  color: #b30000 !important;
+  font-weight: 600;
+  text-transform: capitalize;
+  padding: 8px 16px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  background-color: #b30000;
+  color: #ffffff !important;
+}
+
+/* ===== Hero Banner ===== */
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+  border-bottom: 8px solid #b30000;
+}
+
+.hero-banner .hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(65%);
+  display: block;
+}
+
+.hero-banner .hero-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 2;
+  padding: 20px;
+  background-color: rgba(179, 0, 0, 0.6);
+  border-radius: 12px;
+}
+
+.hero-banner .hero-overlay h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-banner .hero-overlay p {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* ===== Tables & Forms ===== */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #f44336;
+  color: white;
+}
+
+button, input[type=submit] {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover, input[type=submit]:hover {
+  background-color: #d32f2f;
+}
+
+input, select {
+  padding: 6px;
+  margin: 5px 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #b30000;
+  color: white;
+  width: 100%;
+}

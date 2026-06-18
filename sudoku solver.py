@@ -1,4 +1,5 @@
 def is_valid(board, row, col, num):
+    # Check row, column and 3x3 subgrid
     for i in range(9):
         if board[row][i] == num or board[i][col] == num:
             return False
@@ -19,7 +20,7 @@ def solve_sudoku(board):
                         board[row][col] = num
                         if solve_sudoku(board):
                             return True
-                        board[row][col] = 0
+                        board[row][col] = 0  # Backtrack
                 return False
     return True
 
@@ -27,24 +28,8 @@ def print_board(board):
     for row in board:
         print(" ".join(str(num) if num != 0 else '.' for num in row))
 
-board = []
-for i in range(9):
-    while True:
-        try:
-            row = list(map(int, input(f"Row {i+1}: ").split()))
-            if len(row) == 9:
-                board.append(row)
-                break
-            else:
-                print("Please enter exactly 9 numbers.")
-        except ValueError:
-            print("Invalid input. Enter numbers only.")
-
-print("Initial Sudoku Board:")
-print_board(board)
-
-if solve_sudoku(board):
-    print("\nSolved Sudoku Board:")
-    print_board(board)
+if solve_sudoku(sudoku_board):
+    print("Solved Sudoku:")
+    print_board(sudoku_board)
 else:
     print("No solution exists.")

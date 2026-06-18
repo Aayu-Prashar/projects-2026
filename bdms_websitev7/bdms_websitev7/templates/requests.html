@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Blood Requests</h2>
+
+<form method="POST" class="row g-3 mt-3">
+    <div class="col-md-2"><input name="blood_group" placeholder="Blood Group" class="form-control" required></div>
+    <div class="col-md-2"><input name="units" type="number" placeholder="Units" class="form-control" required></div>
+    <div class="col-md-3"><input name="hospital" placeholder="Hospital" class="form-control" required></div>
+    <div class="col-md-3"><input name="contact" placeholder="Contact" class="form-control" required></div>
+    <div class="col-md-2"><input name="date" type="date" class="form-control" required></div>
+    <div class="col-md-2">
+        <select name="status" class="form-control">
+            <option>Pending</option>
+            <option>Fulfilled</option>
+            <option>Cancelled</option>
+        </select>
+    </div>
+    <div class="col-12 text-center">
+        <button type="submit" class="btn btn-danger mt-2">Add Request</button>
+    </div>
+</form>
+
+<hr>
+
+<table class="table table-striped mt-3">
+    <thead class="table-danger">
+        <tr>
+            <th>ID</th><th>Blood Group</th><th>Units</th><th>Hospital</th><th>Contact</th><th>Date</th><th>Status</th><th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for r in requests %}
+        <tr>
+            <td>{{ r.id }}</td>
+            <td>{{ r.blood_group }}</td>
+            <td>{{ r.units }}</td>
+            <td>{{ r.hospital }}</td>
+            <td>{{ r.contact }}</td>
+            <td>{{ r.date }}</td>
+            <td>{{ r.status }}</td>
+            <td>
+                <a href="{{ url_for('delete_request', id=r.id) }}" class="btn btn-sm btn-outline-danger">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

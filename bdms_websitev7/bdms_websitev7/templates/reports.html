@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Reports</h2>
+
+<div class="row text-center mt-4">
+    <div class="col-md-4">
+        <div class="card border-danger">
+            <div class="card-body">
+                <h5 class="card-title text-danger">Total Donors</h5>
+                <p class="card-text display-6">{{ donors_count }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-danger">
+            <div class="card-body">
+                <h5 class="card-title text-danger">Total Donations</h5>
+                <p class="card-text display-6">{{ donations_count }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-danger">
+            <div class="card-body">
+                <h5 class="card-title text-danger">Total Requests</h5>
+                <p class="card-text display-6">{{ requests_count }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

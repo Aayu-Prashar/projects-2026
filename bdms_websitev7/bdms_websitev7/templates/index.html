@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<!-- Hero Banner Section -->
+<section class="hero-banner text-center">
+  <div class="hero-overlay">
+    <h1>Welcome to the Blood Donation Management System</h1>
+    <p>Donate Blood, Save Lives ❤️</p>
+  </div>
+  <img src="{{ url_for('static', filename='blood_donation.jpg') }}" 
+       alt="Blood Donation Banner" 
+       class="hero-image">
+</section>
+{% endblock %}
